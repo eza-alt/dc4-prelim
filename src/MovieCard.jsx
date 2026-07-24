@@ -4,10 +4,10 @@ function MovieCard(props){
     return(
     
     <div>
-        <p>{props.title}</p>
-        <p>{props.year}</p>
-        <p>{props.genre}</p>
-        <p>{props.isWatched ? 'Watched' : 'Not Yet Watched'}</p>
+        <p>Title:{props.title}</p>
+        <p>Year:{props.year}</p>
+        <p>Genre:{props.genre}</p>
+        <p>Is Watched:{props.isWatched ? 'Watched' : 'Not Yet Watched'}</p>
 
     
     </div>
